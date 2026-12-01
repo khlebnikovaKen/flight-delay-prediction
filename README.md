@@ -1,6 +1,6 @@
 # flight-delay-prediction
 
-# ✈️ Прогнозирование задержек авиарейсов
+# Прогнозирование задержек авиарейсов
 
 ![Python](https://shields.io)
 ![Scikit-Learn](https://shields.io)
